@@ -4,9 +4,8 @@
 </div>
 <div align="center">
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=teixdavide&show_icons=true&include_all_commits=true&theme=blue_navy"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=teixdavide&layout=compact&langs_count=7&theme=onedark"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=teixdavide&layout=compact&langs_count=8&hide_values=true&theme=blue_navy"/>
 </div>
-
 
 <!--
 **Davide64-dev/Davide64-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
