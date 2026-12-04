@@ -2,9 +2,8 @@
 <div align="center">
   <img src="name.gif" alt="Name Image" />
 </div>
-
 <div align="center">
-  <img height="180em" src="[https://github-readme-stats.vercel.app/api?username=teixdavide&show_icons=true&theme=onedark&include_all_commits=false&count_private=true](https://github-stats-extended.vercel.app/api?username=teixdavide&show_icons=true&include_all_commits=true&theme=blue_navy)"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=teixdavide&show_icons=true&include_all_commits=true&theme=blue_navy"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=teixdavide&layout=compact&langs_count=7&theme=onedark"/>
 </div>
 
